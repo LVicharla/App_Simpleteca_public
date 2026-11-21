@@ -15,6 +15,11 @@
 </p>
 
 <!-- VÍDEO GENERAL: edita este archivo en GitHub y arrastra aquí videos/simpleteca_video.mp4 -->
+
+
+https://github.com/user-attachments/assets/a8cca0b3-62cb-418d-8dbf-6d91c0aaa34d
+
+
 <p align="center"><a href="videos/simpleteca_video.mp4"><b>▶ Ver el vídeo de todas las categorías</b></a></p>
 
 <p align="center">
@@ -110,6 +115,11 @@ Cada categoría puede tener **objetivos** («Leer 2 libros al mes», «Hacer dep
 Bienestar y hábitos, día a día.
 
 <!-- VÍDEO DIARIO: arrastra aquí videos/simpleteca_diario.mp4 -->
+
+
+https://github.com/user-attachments/assets/7739d13e-33bd-4e67-8f58-2c094b9497a5
+
+
 **[▶ Ver el recorrido del Diario](videos/simpleteca_diario.mp4)**
 
 - **Semana y mes:** ánimo, deporte, planes, ciclo y rutina de cada día de un vistazo.
@@ -128,6 +138,11 @@ Bienestar y hábitos, día a día.
 Finanzas personales con criterio profesional: no solo registra gastos, sino que los analiza.
 
 <!-- VÍDEO FINANZAS: arrastra aquí videos/simpleteca_finanzas_recorrido.mp4 -->
+
+
+https://github.com/user-attachments/assets/ed204b1a-1ca6-4f32-825e-9351c5197668
+
+
 **[▶ Ver el recorrido de Finanzas](videos/simpleteca_finanzas_recorrido.mp4)**
 
 - **Resumen:** patrimonio neto, disponible y deudas, con cuatro ratios y su zona saludable: meses de cobertura, liquidez inmediata, endeudamiento y rentabilidad frente a la inflación.
