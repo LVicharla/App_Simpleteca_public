@@ -1,35 +1,41 @@
 <p align="center">
   <img src="docs/img/logo.jpg" alt="Simpleteca" width="320">
 </p>
+
 <p align="center">
   <b>Tu día, en un solo sitio.</b><br>
   App personal para organizar tareas, ocio, alimentación, diario, proyectos y finanzas.
 </p>
+
 <p align="center">
   <img alt="PWA" src="https://img.shields.io/badge/app-PWA-000000">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-sin%20framework-000000">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-PostgreSQL-00bf63">
   <img alt="Vercel" src="https://img.shields.io/badge/deploy-Vercel-000000">
 </p>
+
 <!-- VÍDEO GENERAL: edita este archivo en GitHub y arrastra aquí videos/simpleteca_video.mp4 -->
- 
+<p align="center"><a href="videos/simpleteca_video.mp4"><b>▶ Ver el vídeo de todas las categorías</b></a></p>
+
 <p align="center">
   <img src="docs/img/categorias.jpg" alt="Pantallas de las categorías de Simpleteca" width="100%">
 </p>
+
 ---
- 
+
 ## Resumen
- 
+
 Simpleteca es una aplicación hecha a medida de mis necesidades personales. Nace de tener la vida repartida entre muchas apps distintas: una para las tareas, otra para los libros, otra para la lista de la compra, otra para los gastos, un cuaderno para el diario… Aquí está todo junto, conectado y con el mismo diseño.
- 
+
 - **Pensada para el día a día:** se instala en el móvil y la pantalla de inicio resume lo que toca hoy en todas las áreas.
 - **Todo conectado:** las tareas, los objetivos y los avisos cruzan categorías. Por ejemplo, la lista de la compra se calcula con el menú y la despensa, y el objetivo de ahorro se cuenta con los movimientos de Finanzas.
 - **Datos que se rellenan solos:** busca libros, películas, series y música en catálogos abiertos, y los alimentos por su código de barras.
 - **Privada por diseño:** acceso solo por invitación y cada persona ve únicamente sus datos.
+
 ---
- 
+
 ## Qué hace
- 
+
 | Categoría | En una línea |
 |---|---|
 | **Inicio** | Las tareas de hoy, los avisos de todas las categorías y acceso rápido a cada una. |
@@ -42,32 +48,36 @@ Simpleteca es una aplicación hecha a medida de mis necesidades personales. Nace
 | **Finanzas** | Salud financiera, movimientos, balance, budget, préstamos y contexto macro. |
 | **Sociedad** | Indicadores oficiales (INE, Eurostat, Banco Mundial, FMI) comparando España con otras regiones. |
 | **Hogar, Mascotas y Otros** | Listas de tareas del día a día. |
- 
+
 Cada categoría puede tener **objetivos** («Leer 2 libros al mes», «Hacer deporte 4 veces por semana») que se cuentan solos con lo que vas apuntando.
- 
+
 ---
- 
+
 ## Funcionalidades por categoría
- 
+
 ### 🏠 Inicio
 - Tarjeta **Hoy** con las tareas del día y su estado.
 - **Avisos** de todas las categorías: tareas vencidas, productos agotados en la despensa, gastos fijos por confirmar…
 - Acceso a cada categoría, con el orden y las categorías visibles a tu gusto, iguales en todos tus dispositivos.
+
 ### ✅ Tareas
 - **Agenda** (vencidas, hoy, próximas, sin fecha), **Calendario** del mes y tareas **sin planificar**.
 - Estado de cada tarea en tres colores: pendiente, en curso y completada.
 - Contadores de hechas, pendientes, en curso y vencidas.
 - Filtros por categoría: desde cualquier categoría se abre su lista de tareas ya filtrada.
+
 ### 📚 Mediateca
 - Pestañas de **Libros, Películas, Series, Juegos y Audio**.
 - Al añadir un título lo busca en catálogos abiertos y trae portada, autor y año.
 - Estado, puntuación del 0 al 10, fechas de inicio y fin, y comentarios. Cada pestaña muestra solo los campos que tienen sentido (por ejemplo, «Fecha vista» en películas).
 - Buscador, filtros por estado, año y mes, y total de completados.
 - Objetivos como «Leer 2 libros al mes» que se cuentan solos.
+
 ### ✈️ Ocio
 - **Hostelería:** restaurantes, bares y cafeterías con zona, tipo, fecha de la visita, precio por persona, enlace a Google Maps, puntuación y comentarios.
 - **Viajes:** país, ciudad, año, presupuesto y gasto, puntuación y comentarios.
 - Filtros por estado, precio y ubicación.
+
 ### 🥗 Alimentación
 - **Menú semanal** por momentos del día, con recetas o alimentos sueltos y raciones según cuántos sois en casa.
 - **Lista de la compra** calculada con el menú menos lo que hay en la despensa, con sugerencias que aceptas o descartas y opción de compartir.
@@ -76,26 +86,31 @@ Cada categoría puede tener **objetivos** («Leer 2 libros al mes», «Hacer dep
 - **Recetas** con ingredientes, raciones, coste y favoritas, e ideas de menú con lo que ya tienes.
 - **Catálogo** de alimentos con precios e histórico, medidas caseras y nutrientes, que se rellenan **escaneando el código de barras**.
 - **Macros:** reparto de lo comido por grupos de alimentos.
+
 ### 📔 Diario
 Bienestar y hábitos, día a día.
- 
+
 <!-- VÍDEO DIARIO: arrastra aquí videos/simpleteca_diario.mp4 -->
- 
+**[▶ Ver el recorrido del Diario](videos/simpleteca_diario.mp4)**
+
 - **Semana y mes:** ánimo, deporte, planes, ciclo y rutina de cada día de un vistazo.
 - **Apuntar el día:** ánimo del 1 al 5 con emociones, deporte con minutos y estado (planificado, hecho o saltado), planes del día y cuidado personal.
 - **Páginas del diario:** editor propio con títulos, resaltados, listas y casillas, con buscador.
 - **Objetivos:** se cuentan solos, por ejemplo «Hacer deporte 4 veces por semana».
+
 ### 🎓 Formación & Proyectos
 - Pestañas de **Proyectos** y **Formación**, con tipo, estado y año.
 - Fechas de inicio y límite, barra de avance y aviso de **fuera de plazo**.
 - Tareas y subtareas con hora, en cronología semanal y en la agenda del día.
 - **Cuaderno de notas** por proyecto, con colores, notas fijadas, listas y casillas.
 - **Hábitos del proyecto** («30 min de inglés al día») y notas de cómo ha ido cada día.
+
 ### 💶 Finanzas
 Finanzas personales con criterio profesional: no solo registra gastos, sino que los analiza.
- 
+
 <!-- VÍDEO FINANZAS: arrastra aquí videos/simpleteca_finanzas_recorrido.mp4 -->
- 
+**[▶ Ver el recorrido de Finanzas](videos/simpleteca_finanzas_recorrido.mp4)**
+
 - **Resumen:** patrimonio neto, disponible y deudas, con cuatro ratios y su zona saludable: meses de cobertura, liquidez inmediata, endeudamiento y rentabilidad frente a la inflación.
 - **Tasa de ahorro y margen discrecional** por el periodo que elijas, con gráficos de ingresos, gastos, ahorro y patrimonio.
 - **Movimientos:** ingresos y gastos por categoría, fijos o variables. Importación de extractos bancarios y exportación a CSV.
@@ -104,41 +119,46 @@ Finanzas personales con criterio profesional: no solo registra gastos, sino que 
 - **Préstamos:** cuadro de amortización (sistema francés) y simulador para amortizar o cambiar cuota o plazo.
 - **Contexto:** tu inflación personal con el IPC por grupos del INE, Euríbor y tipos del BCE.
 - **Privacidad:** sin conexión bancaria ni claves, candado con huella o PIN y cifras ocultables.
+
 ### 🌍 Sociedad
 - Cómo va la sociedad **solo con datos oficiales** (INE, Eurostat, Banco Mundial, FMI y BCE). Si falta un dato, lo dice: nunca lo estima.
 - Satisfacción con la vida y bloques de Economía, Finanzas de los hogares, Impuestos, Social, Política, Medio ambiente, Redes sociales e IA.
 - España comparada con la UE, EEUU, China, el mundo y Galicia, con previsiones solo de organismos oficiales.
 - **Noticiero diario** con los titulares de varios periódicos, agrupados por tema.
 - Los datos se actualizan solos cada día.
+
 ### 🏡 Hogar, Mascotas y Otros
 - Categorías para los asuntos del día a día, cada una con su lista de tareas, sus avisos y su resumen.
 - Además de las del sistema, se pueden crear categorías propias, como Mascotas.
+
 ### 🎯 Objetivos (en todas las categorías)
 - Meta, unidad y periodo (día, semana, mes o año): «Ahorrar 300 € al mes», «Comer legumbres 3 veces por semana».
 - Se cuentan solos con lo que apuntas en cada categoría, o a mano con un toque.
+
 ---
- 
+
 ## Privacidad
- 
+
 - Cada usuario ve solo sus datos (Row Level Security en la base de datos).
 - Acceso solo por invitación.
 - Finanzas sin conexión bancaria: la base de datos rechaza IBAN, tarjetas, DNI, teléfonos y emails.
 - Los datos que aparecen en las imágenes y vídeos son de demostración.
+
 ---
- 
+
 ## Tecnología
- 
+
 | Parte | Herramienta |
 |---|---|
 | App | PWA en HTML, CSS y JavaScript sin framework, con Vite |
 | Base de datos y acceso | Supabase: PostgreSQL, Auth, Row Level Security, Edge Functions y Cron |
 | Publicación | Vercel |
- 
- 
+
+
 ### APIs y datos externos
- 
+
 Todas son públicas y gratuitas, y la app no envía a ninguna de ellas datos personales.
- 
+
 | Uso | Fuente | Archivo del código |
 |---|---|---|
 | Libros (búsqueda, ISBN y portadas) | [Open Library](https://openlibrary.org/developers/api) | `src/mediateca-buscar.js` |
@@ -147,8 +167,7 @@ Todas son públicas y gratuitas, y la app no envía a ninguna de ellas datos per
 | Música y podcasts | [iTunes Search API](https://performance-partners.apple.com/search-api) | `src/mediateca-buscar.js` |
 | Alimentos por código de barras | [Open Food Facts](https://world.openfoodfacts.org/data) | `src/alimentacion.js` |
 | Indicadores de Sociedad y Finanzas | INE, Eurostat, Banco Mundial, FMI y BCE | Funciones de carga de Supabase |
- 
+
 ---
- 
+
 <p align="center">Simpleteca · en desarrollo</p>
- 
