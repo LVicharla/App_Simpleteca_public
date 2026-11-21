@@ -14,13 +14,10 @@
   <img alt="Vercel" src="https://img.shields.io/badge/deploy-Vercel-000000">
 </p>
 
-<!-- VÍDEO GENERAL: edita este archivo en GitHub y arrastra aquí videos/simpleteca_video.mp4 -->
-
-
-https://github.com/user-attachments/assets/a8cca0b3-62cb-418d-8dbf-6d91c0aaa34d
-
-
-<p align="center"><a href="videos/simpleteca_video.mp4"><b>▶ Ver el vídeo de todas las categorías</b></a></p>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/a8cca0b3-62cb-418d-8dbf-6d91c0aaa34d"><img src="docs/gif/categorias.gif" alt="Recorrido por las categorías de Simpleteca" width="300"></a><br>
+  <sub>▶ Pulsa la animación para ver el vídeo completo, con notas</sub>
+</p>
 
 <p align="center">
   <img src="docs/img/categorias.jpg" alt="Pantallas de las categorías de Simpleteca" width="100%">
@@ -114,13 +111,10 @@ Cada categoría puede tener **objetivos** («Leer 2 libros al mes», «Hacer dep
 ### 📔 Diario
 Bienestar y hábitos, día a día.
 
-<!-- VÍDEO DIARIO: arrastra aquí videos/simpleteca_diario.mp4 -->
-
-
-https://github.com/user-attachments/assets/7739d13e-33bd-4e67-8f58-2c094b9497a5
-
-
-**[▶ Ver el recorrido del Diario](videos/simpleteca_diario.mp4)**
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7739d13e-33bd-4e67-8f58-2c094b9497a5"><img src="docs/gif/diario.gif" alt="Recorrido por el Diario" width="300"></a><br>
+  <sub>▶ Pulsa la animación para ver el recorrido completo, con notas</sub>
+</p>
 
 - **Semana y mes:** ánimo, deporte, planes, ciclo y rutina de cada día de un vistazo.
 - **Apuntar el día:** ánimo del 1 al 5 con emociones, deporte con minutos y estado (planificado, hecho o saltado), planes del día y cuidado personal.
@@ -137,13 +131,10 @@ https://github.com/user-attachments/assets/7739d13e-33bd-4e67-8f58-2c094b9497a5
 ### 💶 Finanzas
 Finanzas personales con criterio profesional: no solo registra gastos, sino que los analiza.
 
-<!-- VÍDEO FINANZAS: arrastra aquí videos/simpleteca_finanzas_recorrido.mp4 -->
-
-
-https://github.com/user-attachments/assets/ed204b1a-1ca6-4f32-825e-9351c5197668
-
-
-**[▶ Ver el recorrido de Finanzas](videos/simpleteca_finanzas_recorrido.mp4)**
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/ed204b1a-1ca6-4f32-825e-9351c5197668"><img src="docs/gif/finanzas.gif" alt="Recorrido por Finanzas" width="300"></a><br>
+  <sub>▶ Pulsa la animación para ver el recorrido completo, con notas</sub>
+</p>
 
 - **Resumen:** patrimonio neto, disponible y deudas, con cuatro ratios y su zona saludable: meses de cobertura, liquidez inmediata, endeudamiento y rentabilidad frente a la inflación.
 - **Tasa de ahorro y margen discrecional** por el periodo que elijas, con gráficos de ingresos, gastos, ahorro y patrimonio.
