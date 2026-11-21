@@ -34,6 +34,20 @@ Simpleteca es una aplicación hecha a medida de mis necesidades personales. Nace
 
 ---
 
+## Mi papel
+
+Es un proyecto personal que he hecho de principio a fin, **con ayuda de herramientas de IA** para programar.
+
+- **Idea y producto:** qué necesitaba resolver, qué categorías tiene la app y cómo se conectan entre sí.
+- **Diseño visual y funcional:** identidad, colores, tipografías y pantallas, pensadas primero para el móvil.
+- **Arquitectura y datos:** elegí Supabase (PostgreSQL) para aprender bases de datos. Diseñé el modelo de datos, la seguridad por usuario (Row Level Security) y más de 60 scripts SQL que construyen la base paso a paso.
+- **Lógica financiera:** ratios de salud financiera, balance, budget, amortización de préstamos e inflación personal.
+- **Pruebas:** los scripts se prueban en una base de pruebas antes de aplicarlos, y las pantallas se revisan con datos de demostración.
+
+> Este es un repositorio de presentación. El código está en un repositorio privado, disponible bajo petición.
+
+---
+
 ## Qué hace
 
 | Categoría | En una línea |
@@ -153,6 +167,7 @@ Finanzas personales con criterio profesional: no solo registra gastos, sino que 
 | App | PWA en HTML, CSS y JavaScript sin framework, con Vite |
 | Base de datos y acceso | Supabase: PostgreSQL, Auth, Row Level Security, Edge Functions y Cron |
 | Publicación | Vercel |
+| Desarrollo | Con ayuda de herramientas de IA |
 
 
 ### APIs y datos externos
