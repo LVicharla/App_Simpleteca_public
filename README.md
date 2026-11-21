@@ -44,6 +44,11 @@ Es un proyecto personal que he hecho de principio a fin, **con ayuda de herramie
 - **Lógica financiera:** ratios de salud financiera, balance, budget, amortización de préstamos e inflación personal.
 - **Pruebas:** los scripts se prueban en una base de pruebas antes de aplicarlos, y las pantallas se revisan con datos de demostración.
 
+**Mi base previa**
+
+- **Python básico:** hice un curso que me dio la base de programación para entender cómo se obtienen datos de fuentes externas, como las APIs de libros, series o datos oficiales que usa la app.
+- **Arquitectura y modelado de datos:** a lo largo de mi trayectoria profesional y personal me he formado en Power BI y PostgreSQL. Esa base me ayudó a decidir cómo organizar la información de la app: qué tablas necesitaba, cómo se relacionan y dónde hacer cada cálculo.
+
 > Este es un repositorio de presentación. El código está en un repositorio privado, disponible bajo petición.
 
 ---
