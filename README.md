@@ -99,6 +99,12 @@ Cada categoría puede tener **objetivos** («Leer 2 libros al mes», «Hacer dep
 - Filtros por estado, precio y ubicación.
 
 ### 🥗 Alimentación
+
+
+
+https://github.com/user-attachments/assets/450f7a57-ebb6-429f-9090-67fdd908258a
+
+
 - **Menú semanal** por momentos del día, con recetas o alimentos sueltos y raciones según cuántos sois en casa.
 - **Lista de la compra** calculada con el menú menos lo que hay en la despensa, con sugerencias que aceptas o descartas y opción de compartir.
 - **Despensa** con nivel de cada alimento (hay, poco, agotado), cantidad, ubicación y caducidad. Lo comprado se suma y lo cocinado se resta solo.
